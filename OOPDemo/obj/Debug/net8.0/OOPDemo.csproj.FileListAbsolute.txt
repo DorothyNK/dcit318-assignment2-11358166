@@ -1,0 +1,14 @@
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\bin\Debug\net8.0\OOPDemo.exe
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\bin\Debug\net8.0\OOPDemo.deps.json
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\bin\Debug\net8.0\OOPDemo.runtimeconfig.json
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\bin\Debug\net8.0\OOPDemo.dll
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\bin\Debug\net8.0\OOPDemo.pdb
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\obj\Debug\net8.0\OOPDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\obj\Debug\net8.0\OOPDemo.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\obj\Debug\net8.0\OOPDemo.AssemblyInfo.cs
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\obj\Debug\net8.0\OOPDemo.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\obj\Debug\net8.0\OOPDemo.dll
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\obj\Debug\net8.0\refint\OOPDemo.dll
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\obj\Debug\net8.0\OOPDemo.pdb
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\obj\Debug\net8.0\OOPDemo.genruntimeconfig.cache
+C:\Users\Hp\Desktop\dcit318-assignment2-11358166\OOPDemo\obj\Debug\net8.0\ref\OOPDemo.dll
